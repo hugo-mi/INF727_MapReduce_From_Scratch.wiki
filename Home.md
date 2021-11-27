@@ -195,7 +195,7 @@ En généralisant cela donne
 
 ### Résultat
 
-https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic.png
+![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic.png)
 
 ### Performance avec 3 machines
 
