@@ -117,11 +117,11 @@ De plus, le mode de partage des ressources dans l’architecture distribuée que
 
 4.	Création des intervalles pour sélectionner les N lignes qui seront intégrées dans chaque partition
 
-`int1 = split_line`
-`int2 = 2 * split_line`
-`int3 = 3 * split_line`
-`…`
-`int30 = 30*(split_line) + remaining_line`
+`int1 = split_line
+int2 = 2 * split_line
+int3 = 3 * split_line
+…
+int30 = 30*(split_line) + remaining_line`
 
 En généralisant ça donne : 
 _**int(i) = i * split_line et int_last(i) = i*(split_line) + remaining_line**_
@@ -213,7 +213,7 @@ https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output
 
 **Output**
 
-![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3.png)
+![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3_.png)
 
 
 ### Performance avec 30 machines
@@ -224,7 +224,7 @@ https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output
 
 **Fichier texte "domaine_public_fluvial.txt" de 71 ko**
 
-![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3_.png)
+![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_30_.png)
 
 ## Version améliorée de MapReduce (Passage en DataFrame)
 
