@@ -209,11 +209,11 @@ https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output
 
 **Fichier texte "domaine_public_fluvial.txt" de 71 ko**
 
-![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3.png)
+![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3_.png)
 
 **Output**
 
-![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3_.png)
+![](https://github.com/hugo-mi/INF727_MapReduce_From_Scratch/blob/main/Images/Output_Basic3.png)
 
 
 ### Performance avec 30 machines
